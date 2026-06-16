@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    font-family: "Roboto", sans-serif;
+    background: #36384d;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+ 
+.container {
+     width: 100%;
+     max-width: 930px;
+}
+ 
+.signup-card {
+    background: white;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px;
+    gap: 40px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+ 
+.content {
+    flex: 1;
+    padding: 20px;
+}
+ 
+.content h1 {
+    font-size: 3.5rem;
+    color: #242742;
+    margin-bottom: 24px;
+    line-height: 1;
+}
+ 
+.content p {
+    color: #36384d;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+ 
+.content ul {
+    list-style: none;
+    margin-bottom: 32px;
+}
+ 
+.content ul li {
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 16px;
+    color: #36384d;
+}
+ 
+.content ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 2px;
+    width: 20px;
+    height: 20px;
+    background-image: url("./images/icon-list.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+ 
+label {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #242742;
+    margin-bottom: 8px;
+
+}
+ 
+input {
+    height: 56px;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+ 
+input:focus {
+    outline: none;
+    border-color: #242742;
+}
+
+.error-message {
+    color: #ff4d4d;
+    font-size: 0.8rem;
+    margin-bottom: 10px;
+    display: block;
+    min-height: 16px;
+}
+ 
+.input-error {
+    border: 1px solid #ff4d4d;
+    background: #ffecec;
+}
+
+button {
+    height: 56px;
+    border: none;
+    border-radius: 8px;
+    background: #242742;
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+ 
+button:hover {
+    background: linear-gradient(90deg, #ff537b, #ff693e);
+    box-shadow: 0 15px 30px rgba(255, 98, 87, 0.4);
+    transform: translateY(-2px);
+}
+
+.image-side {
+    width: 400px;
+    flex-shrink: 0;
+}
+ 
+.image-side img {
+    width: 100%;
+    display: block;
+}
+
+.success-message {
+    width: 100%;
+    display: none;
+    background: white;
+    border-radius: 30px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.success-message.active {
+    display: flex;
+    justify-content: center;
+}
+
+.success-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+ 
+.success-card h2 {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #242742;
+}
+ 
+.success-card p {
+    margin-bottom: 16px;
+    text-align: center;
+    color: #36384d;
+}
+ 
+.small {
+    font-size: 0.9rem;
+}
+ 
+.dismiss-btn {
+    margin-top: 20px;
+    width: 100%;
+}
+ 
